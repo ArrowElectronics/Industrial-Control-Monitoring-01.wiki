@@ -26,7 +26,7 @@ See **iCOMOX Board Layout** [here](iCOMOX-Board-Layout)
 See [product brief](../blob/master/board_design/iCOMOX_PB.pdf) for a summary of product features and benefits.
 
 ### Featured Products
-[Analog Devices ADUM4160](https://www.analog.com/en/products/adum4160.html): Ultra low power ARM® Cortex®-M4F MCU with integrated power management  
+[Analog Devices ADUM4160](https://www.arrow.com/en/products/search?cat=&q=ADUM4160&r=true): Ultra low power ARM® Cortex®-M4F MCU with integrated power management  
 [Analog Devices ADXL356](https://www.arrow.com/en/products/search?cat=&q=ADXL356&r=true): 3-axis accelerometer serves as a vibration sensor  
 [Analog Devices LTC5800-IPM](https://www.arrow.com/en/products/search?q=LTC5800-IPM&cat=&r=true&promoGroupLevel=man&filters=Manufacturer_name:Analog%20Devices;): SmartMesh IP 2.4 GHz, 802.15.4e SoC as either a wireless mote, e-manager, or access point mote in a SmartMesh IP network  
 [Analog Devices ADXL362](https://www.arrow.com/en/products/search?q=ADXL362&cat=&r=true&promoGroupLevel=main&filters=Manufacturer_name:Analog%20Devices;): Ultra-low power, low-g accelerometer  
