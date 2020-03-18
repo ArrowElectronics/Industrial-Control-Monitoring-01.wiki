@@ -4,7 +4,6 @@ The Industrial-Control-Monitoring-01 (ICM-01) kit is an evaluation board based o
 measurement system. It enables both configuration, and reading measurement results over a standard RS485 channel.
 Configuration modes are accessed using on-board switches. Additional information on the state of the system is offered by colored LEDs on board. In default configuration, the system periodically measures temperature using a K-type thermocouple, with a cold junction on board.
 
-<br/> 
 The ICM-01 kit (Figure below) comprises the following four components:
 * ICM-01 Board
 * ICM-01 Firmware
