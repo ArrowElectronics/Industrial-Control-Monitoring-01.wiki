@@ -1,0 +1,47 @@
+# ICM-01: Industrial-Control-Monitoring-01
+
+The Industrial-Control-Monitoring-01 (ICM-01) kit is an evaluation board based on the LTC2983 temperature
+measurement system. It enables both configuration, and reading measurement results over a standard RS485 channel.
+Configuration modes are accessed using on-board switches. Additional information on the state of the system is offered by colored LEDs on board. In default configuration, the system periodically measures temperature using a K-type thermocouple, with a cold junction on board.
+
+<br/> 
+The ICM-01 kit (Figure below) comprises the following four components:  
+* ICM-01 Board
+* ICM-01 Firmware
+
+The following items are required to evaluate the ICM-01 kit:
+* Micro USB Cable – Connects the ICM-01 to the USB port of a PC for the purpose of firmware programming
+* RS485-USB Virtual COM Port Cable - Allows ICM-01 to send temperature data to PC
+* K-type Thermocouples - For measuring temperature
+* PC Serial Terminal Software
+
+    ![](https://github.com/ArrowElectronics/iCOMOX/blob/master/images/iCOMOX_DA_Kit.png)  
+
+    <p align="center"><b>Figure: The iCOMOX DA Kit</b></p>
+
+PC Serial Terminal Software can be used to send commands to the ICM-01 Board. These commands are sent via a virtual COM port via a USB connection. They are then converted to RS485 using a converter cable. The ICM-01 board receives this data and responds with measurements results, which are received by the PC Serial Terminal Software and displayed to the user.
+
+See **iCOMOX Board Layout** [here](iCOMOX-Board-Layout)  
+
+### Further Details
+See [product brief](../blob/master/board_design/iCOMOX_PB.pdf) for a summary of product features and benefits.
+
+### Featured Products
+[Analog Devices ADuCM4050](https://www.arrow.com/en/products/search?cat=&q=ADuCM4050&r=true): Ultra low power ARM® Cortex®-M4F MCU with integrated power management  
+[Analog Devices ADXL356](https://www.arrow.com/en/products/search?cat=&q=ADXL356&r=true): 3-axis accelerometer serves as a vibration sensor  
+[Analog Devices LTC5800-IPM](https://www.arrow.com/en/products/search?q=LTC5800-IPM&cat=&r=true&promoGroupLevel=man&filters=Manufacturer_name:Analog%20Devices;): SmartMesh IP 2.4 GHz, 802.15.4e SoC as either a wireless mote, e-manager, or access point mote in a SmartMesh IP network  
+[Analog Devices ADXL362](https://www.arrow.com/en/products/search?q=ADXL362&cat=&r=true&promoGroupLevel=main&filters=Manufacturer_name:Analog%20Devices;): Ultra-low power, low-g accelerometer  
+[Analog Devices ADT7410](https://www.arrow.com/en/products/search?cat=&q=ADT7410&r=true): Temperature sensor with ±0.5°C accurate with 16-bit resolution  
+[Bosch BMM150](https://www.arrow.com/en/products/search?q=BMM150&cat=&r=true&promoGroupLevel=man&filters=Manufacturer_name:Bosch;): 3-axis magnetic field sensor  
+[Infineon IM69D130](https://www.arrow.com/en/products/search?cat=&q=IM69D130&r=true): High-performance MEMS microphone
+
+
+## Next Steps
+* [Quick Start](Quick-Start)
+* [Flash Programmer](Flash-Programmer)
+
+## Reference documentation  
+* [BOM](../blob/master/BOM%20and%20Schematics/COMOX-BOM.xlsx)
+* [Schematics](../blob/master/BOM%20and%20Schematics/Schematics-iCOMOX-Smart-Mesh.pdf)
+* [PCB CAD Layout Files](../blob/master/BOM%20and%20Schematics/Schematics-iCOMOX-Smart-Mesh.pdf)
+* [iCOMOX Product Brochure](../blob/master/iCOMOX_Product_Brochure.pdf)
