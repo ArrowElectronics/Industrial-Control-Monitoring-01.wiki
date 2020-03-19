@@ -68,7 +68,7 @@ Configuration frames are received by the evaluation system while it is in Config
 **RAW_CH_CONFIG**  
 Configure a channel of the LTC2983 temperature measurement system.  
 
-_Figure to be placed_  
+![](https://github.com/ArrowElectronics/Industrial-Control-Monitoring-01/blob/master/Images/Raw%20CH.png)    
 
 CH identifies the channel to be configured, binary coded unsigned integer number in the range of 1 to 20.  
 
