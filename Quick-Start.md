@@ -68,7 +68,7 @@ Configuration frames are received by the evaluation system while it is in Config
 **RAW_CH_CONFIG**  
 Configure a channel of the LTC2983 temperature measurement system.  
 
-![](https://github.com/ArrowElectronics/Industrial-Control-Monitoring-01/blob/master/Images/Raw%20CH.png)    
+![](https://github.com/ArrowElectronics/Industrial-Control-Monitoring-01/blob/master/Images/Raw_CH_Config.PNG)  
 
 CH identifies the channel to be configured, binary coded unsigned integer number in the range of 1 to 20.  
 
@@ -77,7 +77,8 @@ B4-B1 contain the 32 bits of configuration flags used to configure the given cha
 **ENABLE_CH**  
 Enable a set of channels for periodic measurement.  
 
-_Figure to be placed_   
+![](https://github.com/ArrowElectronics/Industrial-Control-Monitoring-01/blob/master/Images/Enable%20CH.png)  
+    
 
 EN4-EN1 bytes identify channels to be enabled or disabled. The bytes follow big-endian order, the first bit of EN4 is bit 31, the last bit of EN1 is bit 0. Bits 31-20 are unused. Writing ‘1’ in bit n enables channel (n+1) of the measurement system. Writing ‘0’ in bit n disables channel (n+1) of the measurement system.  
 
