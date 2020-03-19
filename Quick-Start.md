@@ -66,4 +66,34 @@ A detailed description of the possible communication frames is the following.
 Configuration frames are received by the evaluation system while it is in Configuration mode. In case of sending incorrect configuration data, the frames may be retransmitted to correct. Auto mode may be used as an operational starting point.  
 
 **RAW_CH_CONFIG**  
-Configure a channel of the LTC2983 temperature measurement system.
+Configure a channel of the LTC2983 temperature measurement system.  
+
+_Figure to be placed_  
+
+CH identifies the channel to be configured, binary coded unsigned integer number in the range of 1 to 20.  
+
+B4-B1 contain the 32 bits of configuration flags used to configure the given channel. The bytes follow big-endian order, the first bit of B4 is bit 31, the last bit of B1 is bit 0. See the **_datasheet_** for the meaning and function of individual configuration bits.  
+
+**ENABLE_CH**  
+Enable a set of channels for periodic measurement.  
+
+_Figure to be placed_   
+
+EN4-EN1 bytes identify channels to be enabled or disabled. The bytes follow big-endian order, the first bit of EN4 is bit 31, the last bit of EN1 is bit 0. Bits 31-20 are unused. Writing ‘1’ in bit n enables channel (n+1) of the measurement system. Writing ‘0’ in bit n disables channel (n+1) of the measurement system.  
+
+**SAMPLE_RATE**  
+Configures the frequency of periodic measurement.
+
+_Figure to be placed_   
+
+SR identifies the time period between consecutive measurements. The valid SR values and the corresponding time periods are listed in Table below.  
+
+| SR value | Time period |
+|----------|-------------|
+| 0x01 | One second |
+| 0x02 | Two seconds |
+| 0x03 | Five seconds |
+| 0x04 | Ten seconds |
+| 0x05 | Thirty seconds |
+| 0x06 | Sixty seconds |
+**Table: Sample rates**  
