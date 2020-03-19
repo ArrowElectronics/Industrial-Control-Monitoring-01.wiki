@@ -11,4 +11,4 @@ Onboard DAPLink device
 - HID - CMSIS-DAP compliant debug channel
 - WEBUSB HID - CMSIS-DAP compliant debug channel
 
-Copy diagram from Onboard DAPLink device
+![](https://github.com/ArrowElectronics/Industrial-Control-Monitoring-01/blob/master/Images/Onboard_DAPLink.PNG)  
