@@ -1,9 +1,3 @@
-Anion: use this file: AR_SDAB_DEV V1 O1
-User guide
-
-Insert all text starting at "Processes of measurement"
-
-
 # Processes of measurement 
  
 ## Single measurement  
@@ -65,3 +59,11 @@ Every frame begins with the operation code byte, which identifies the frame. Dep
 
 **Table: Opcode Names**  
 
+A detailed description of the possible communication frames is the following.  
+
+### Configuration frames  
+
+Configuration frames are received by the evaluation system while it is in Configuration mode. In case of sending incorrect configuration data, the frames may be retransmitted to correct. Auto mode may be used as an operational starting point.  
+
+**RAW_CH_CONFIG**  
+Configure a channel of the LTC2983 temperature measurement system.
