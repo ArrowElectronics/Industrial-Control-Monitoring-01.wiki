@@ -77,7 +77,7 @@ B4-B1 contain the 32 bits of configuration flags used to configure the given cha
 **ENABLE_CH**  
 Enable a set of channels for periodic measurement.  
 
-![](https://github.com/ArrowElectronics/Industrial-Control-Monitoring-01/blob/master/Images/Enable%20CH.png)  
+![](https://github.com/ArrowElectronics/Industrial-Control-Monitoring-01/blob/master/Images/Enable_CH.PNG)  
     
 
 EN4-EN1 bytes identify channels to be enabled or disabled. The bytes follow big-endian order, the first bit of EN4 is bit 31, the last bit of EN1 is bit 0. Bits 31-20 are unused. Writing ‘1’ in bit n enables channel (n+1) of the measurement system. Writing ‘0’ in bit n disables channel (n+1) of the measurement system.  
