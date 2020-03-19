@@ -72,7 +72,7 @@ _Figure to be placed_
 
 CH identifies the channel to be configured, binary coded unsigned integer number in the range of 1 to 20.  
 
-B4-B1 contain the 32 bits of configuration flags used to configure the given channel. The bytes follow big-endian order, the first bit of B4 is bit 31, the last bit of B1 is bit 0. See the **_datasheet_** for the meaning and function of individual configuration bits.  
+B4-B1 contain the 32 bits of configuration flags used to configure the given channel. The bytes follow big-endian order, the first bit of B4 is bit 31, the last bit of B1 is bit 0. See the [datasheet](https://www.analog.com/media/en/technical-documentation/data-sheets/2983fc.pdf) for the meaning and function of individual configuration bits.  
 
 **ENABLE_CH**  
 Enable a set of channels for periodic measurement.  
