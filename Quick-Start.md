@@ -85,7 +85,7 @@ EN4-EN1 bytes identify channels to be enabled or disabled. The bytes follow big-
 **SAMPLE_RATE**  
 Configures the frequency of periodic measurement.
 
-_Figure to be placed_   
+![](https://github.com/ArrowElectronics/Industrial-Control-Monitoring-01/blob/master/Images/Sample_Rate.PNG)    
 
 SR identifies the time period between consecutive measurements. The valid SR values and the corresponding time periods are listed in Table below.  
 
@@ -103,21 +103,21 @@ SR identifies the time period between consecutive measurements. The valid SR val
 **START_MEAS**  
 Initiate single measurement.  
 
-_Figure to be placed_   
+![](https://github.com/ArrowElectronics/Industrial-Control-Monitoring-01/blob/master/Images/Start_Meas.PNG)     
 
 CH identifies the channel to be measured, binary coded unsigned integer number in the range of 1 to 20.  
 
 **START_PERIODIC**  
 Start periodic measurement on previously configured and enabled channels, with previously configured time period.  
 
-_Figure to be placed_   
+![](https://github.com/ArrowElectronics/Industrial-Control-Monitoring-01/blob/master/Images/Start_Periodic.PNG)  
 
 Single byte transaction.  
 
 **STOP_PERIODIC**  
 Stop periodic measurement.  
 
-_Figure to be placed_   
+![](https://github.com/ArrowElectronics/Industrial-Control-Monitoring-01/blob/master/Images/Stop_Periodic.PNG)     
 
 Single byte transaction.  
 
@@ -128,7 +128,7 @@ Result frames are transmitted by the evaluation system while it is in Run mode.
 **MEAS_RESULTS**  
 Temperature results. The system transmits the measured temperature in degrees C, in case the measurement took place correctly, and did not yield any faults.  
 
-_Figure to be placed_   
+![](https://github.com/ArrowElectronics/Industrial-Control-Monitoring-01/blob/master/Images/Meas_Results.PNG)     
 
 CH identifies the channel corresponding to the measurement result.  
 
@@ -137,7 +137,7 @@ T4-T1 hold the measured temperature value. The bytes follow big-endian order, th
 **MEAS_ERROR**  
 Error flags. In case a measurement yielded faults, the system transmits the error flags returned by the LTC2983 device.  
 
-_Figure to be placed_   
+![](https://github.com/ArrowElectronics/Industrial-Control-Monitoring-01/blob/master/Images/Meas_Error.PNG)     
 
 CH identifies the channel corresponding to the measurement result.  
 
