@@ -12,7 +12,7 @@ In case of single measurement, the system performs a temperature measurement on 
 
 In order to initiate a single measurement on a given channel:  
 1. Set the system to Configuration mode using switch 1  
-2. Send frame to start measurement over the RS485 channel (see [frame definitions](#Frame definitions))  
+2. Send frame to start measurement over the RS485 channel (see [frame definitions](#Frame-definitions))  
 3. Set the system to Run mode  
 
 After returning to Run mode, the system will carry out the required measurement and transmit
