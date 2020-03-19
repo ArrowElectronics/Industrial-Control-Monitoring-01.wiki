@@ -1,9 +1,4 @@
-Anion: Use file AR_SDAB_DEV V1 O1
-Feature Specification
-
-
-Use this text:
-Onboard DAPLink device
+## Onboard DAPLink device  
 - Based on Arm MBED DAPLink
 - STM32F103 CPU
 - MSC - drag-n-drop programming flash memory
