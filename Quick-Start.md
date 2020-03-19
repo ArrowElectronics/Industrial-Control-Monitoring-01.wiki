@@ -140,9 +140,11 @@ _Figure to be placed_
 
 CH identifies the channel corresponding to the measurement result.  
 
-ERR holds the value of error flags. See the **_datasheet_** for the description of the individual bits.  
+ERR holds the value of error flags. See the [datasheet](https://www.analog.com/media/en/technical-documentation/data-sheets/2983fc.pdf) for the description of the individual bits.  
 
 ## Example: evaluation of the protocol  
 
-Using a USB to RS485 serial converter allows direct configuration of the measurement system from a PC environment. The configuration and measurement functionalities may be validated using a terminal software capable of transmitting and receiving raw binary data. HTerm is a free terminal emulator that allows transmitting in binary or hexadecimal format, as well as frlexible formatting and printing of received data. Examples of received and transmitted frames using
-HTerm are shown in Diagram below.
+Using a USB to RS485 serial converter allows direct configuration of the measurement system from a PC environment. The configuration and measurement functionalities may be validated using a terminal software capable of transmitting and receiving raw binary data. [HTerm](http://der-hammer.info/pages/terminal.html) is a free terminal emulator that allows transmitting in binary or hexadecimal format, as well as flexible formatting and printing of received data. Examples of received and transmitted frames using HTerm are shown in below Diagram.  
+
+_Figure to be placed_   
+
