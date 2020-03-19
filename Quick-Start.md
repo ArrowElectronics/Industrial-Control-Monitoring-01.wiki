@@ -95,5 +95,54 @@ SR identifies the time period between consecutive measurements. The valid SR val
 | 0x03 | Five seconds |
 | 0x04 | Ten seconds |
 | 0x05 | Thirty seconds |
-| 0x06 | Sixty seconds |
+| 0x06 | Sixty seconds | 
+
 **Table: Sample rates**  
+
+**START_MEAS**  
+Initiate single measurement.  
+
+_Figure to be placed_   
+
+CH identifies the channel to be measured, binary coded unsigned integer number in the range of 1 to 20.  
+
+**START_PERIODIC**  
+Start periodic measurement on previously configured and enabled channels, with previously configured time period.  
+
+_Figure to be placed_   
+
+Single byte transaction.  
+
+**STOP_PERIODIC**  
+Stop periodic measurement.  
+
+_Figure to be placed_   
+
+Single byte transaction.  
+
+### Result frames  
+
+Result frames are transmitted by the evaluation system while it is in Run mode.  
+
+**MEAS_RESULTS**  
+Temperature results. The system transmits the measured temperature in degrees C, in case the measurement took place correctly, and did not yield any faults.  
+
+_Figure to be placed_   
+
+CH identifies the channel corresponding to the measurement result.  
+
+T4-T1 hold the measured temperature value. The bytes follow big-endian order, the first bit of T4 is bit 31, the last bit of T1 is bit 0. The value is in Q22.10, two’s complement format, where the upper 22 bits are the integer part, and the lower 10 bits are the fractional part.  
+
+**MEAS_ERROR**  
+Error flags. In case a measurement yielded faults, the system transmits the error flags returned by the LTC2983 device.  
+
+_Figure to be placed_   
+
+CH identifies the channel corresponding to the measurement result.  
+
+ERR holds the value of error flags. See the **_datasheet_** for the description of the individual bits.  
+
+## Example: evaluation of the protocol  
+
+Using a USB to RS485 serial converter allows direct configuration of the measurement system from a PC environment. The configuration and measurement functionalities may be validated using a terminal software capable of transmitting and receiving raw binary data. HTerm is a free terminal emulator that allows transmitting in binary or hexadecimal format, as well as frlexible formatting and printing of received data. Examples of received and transmitted frames using
+HTerm are shown in Diagram below.
