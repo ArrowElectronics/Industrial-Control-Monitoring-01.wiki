@@ -44,7 +44,7 @@ The default configuration of the data acquisition system executes periodic measu
 
 The configuration data, and measurement results are transmitted bytewise in raw binary format. The definitions of the frames of communication are the following.  
 
-Every frame begins with the operation code byte, which identifies the frame. Depending on the frame, a variable number of data bytes may follow. See the opcode bytes in Table below.  
+Every frame begins with the operation code byte, which identifies the frame. Depending on the frame, a variable number of data bytes may follow. See the opcode bytes in the Table below.  
 
 | Opcode | Name |
 |--------|------|
@@ -87,7 +87,7 @@ Configures the frequency of periodic measurement.
 
 ![](https://github.com/ArrowElectronics/Industrial-Control-Monitoring-01/blob/master/Images/Sample_Rate.PNG)    
 
-SR identifies the time period between consecutive measurements. The valid SR values and the corresponding time periods are listed in Table below.  
+SR identifies the time period between consecutive measurements. The valid SR values and the corresponding time periods are listed in the Table below.  
 
 | SR value | Time period |
 |----------|-------------|
@@ -145,7 +145,7 @@ ERR holds the value of error flags. See the [datasheet](https://www.analog.com/m
 
 ## Example: evaluation of the protocol  
 
-Using a USB to RS485 serial converter allows direct configuration of the measurement system from a PC environment. The configuration and measurement functionalities may be validated using a terminal software capable of transmitting and receiving raw binary data. [HTerm](http://der-hammer.info/pages/terminal.html) is a free terminal emulator that allows transmitting in binary or hexadecimal format, as well as flexible formatting and printing of received data. Examples of received and transmitted frames using HTerm are shown in below Figure.  
+Using a USB to RS485 serial converter allows direct configuration of the measurement system from a PC environment. The configuration and measurement functionalities may be validated using a terminal software capable of transmitting and receiving raw binary data. [HTerm](http://der-hammer.info/pages/terminal.html) is a free terminal emulator that allows transmitting in binary or hexadecimal format, as well as flexible formatting and printing of received data. Examples of received and transmitted frames using HTerm are shown in the below Figure.  
 
 ![](https://github.com/ArrowElectronics/Industrial-Control-Monitoring-01/blob/master/Images/Frames_in_Terminal_Emulator.PNG)     
 
