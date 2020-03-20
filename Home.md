@@ -18,6 +18,11 @@ The following items are required to evaluate the ICM-01 kit:
 
 <p align="center"><b>Figure: ICM-01 kit</b></p>
 
+![](https://github.com/ArrowElectronics/Industrial-Control-Monitoring-01/blob/master/Images/Temperature%20Sensor-Pin%20assignments.png)  
+
+<b>Figure: Temperature Sensor with Pin assignments </b>
+
+
 PC Serial Terminal Software can be used to send commands to the ICM-01 Board. These commands are sent via a virtual COM port via a USB connection. They are then converted to RS485 using a converter cable. The ICM-01 board receives this data and responds with measurement results, which are received by the PC Serial Terminal Software and displayed to the user.
 
 See **iCOMOX Board Layout** [here](iCOMOX-Board-Layout)  
