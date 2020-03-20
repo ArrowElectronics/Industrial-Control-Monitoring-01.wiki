@@ -19,9 +19,9 @@ The following items are required to evaluate the ICM-01 kit:
 <p align="center"><b>Figure: ICM-01 kit</b></p>
 
 <p align="center">
-<img src="https://github.com/ArrowElectronics/Industrial-Control-Monitoring-01/blob/master/Images/Temperature%20Sensor-Pin%20assignments.png" width="400">
+<img src="https://github.com/ArrowElectronics/Industrial-Control-Monitoring-01/blob/master/Images/Temperature%20Sensor-Pin%20assignments.png" width="450">
 <br>
-<b>Figure: Temperature Sensor with Pin assignments </b>
+<b>Figure: Temperature Sensor - Pin Assignments </b>
 </p>
 
 
