@@ -14,7 +14,9 @@ The following items are required to evaluate the ICM-01 kit:
 * K-type Thermocouples - For measuring temperature
 * PC Serial Terminal Software
 
-    ![](https://github.com/ArrowElectronics/Industrial-Control-Monitoring-01/blob/master/Images/Top_assembly_with_descriptions_Mar20.png)  
+    ![](https://github.com/ArrowElectronics/Industrial-Control-Monitoring-01/blob/master/Images/Top_assembly_with_descriptions_Mar20.png) 
+
+![](https://github.com/ArrowElectronics/Industrial-Control-Monitoring-01/blob/master/Images/Top_assembly_with_descriptions_Mar20.jpg) 
 
     <p align="center"><b>Figure: ICM-01 kit</b></p>
 
