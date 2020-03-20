@@ -14,11 +14,9 @@ The following items are required to evaluate the ICM-01 kit:
 * K-type Thermocouples - For measuring temperature
 * PC Serial Terminal Software
 
-    ![](https://github.com/ArrowElectronics/Industrial-Control-Monitoring-01/blob/master/Images/Top_assembly_with_descriptions_Mar20.png) 
-
     ![](https://github.com/ArrowElectronics/Industrial-Control-Monitoring-01/blob/master/Images/Top_assembly_with_descriptions_Mar20.jpg)  
 
-<p align="center"><b>Figure: ICM-01 kit</b></p>
+    <p align="center"><b>Figure: ICM-01 kit</b></p>
 
 PC Serial Terminal Software can be used to send commands to the ICM-01 Board. These commands are sent via a virtual COM port via a USB connection. They are then converted to RS485 using a converter cable. The ICM-01 board receives this data and responds with measurements results, which are received by the PC Serial Terminal Software and displayed to the user.
 
