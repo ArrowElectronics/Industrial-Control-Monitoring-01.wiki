@@ -29,8 +29,18 @@ The following items are required to evaluate the ICM-01 kit:
 ### Block Diagram
 coming soon...
 
-
+### Description
 PC Serial Terminal Software can be used to send commands to the ICM-01 Board. These commands are sent via a virtual COM port via a USB connection. They are then converted to RS485 using a converter cable. The ICM-01 board receives this data and responds with measurement results, which are received by the PC Serial Terminal Software and displayed to the user.
+
+LED functionality is described in the table above. Note that there is also a third LED, LD3, which is a status indicator of the DAPLink interface MCU.
+
+Most types of USB to RS485 converters should work properly, but since the RS485 standard doesn't specify a connector pinout configuration, it is important to insure the DB9 pinout matches that of the schematic.
+
+This [SerialComm](https://www.serialcomm.com/USB_adapters/USB_converters/usb_to_rs485_adapter/usb_to_rs485_adapter.product_general_info.aspx) converter uses the correct pin configuration for our board.
+  
+Another possible solution is to use an adapter such as [this product from FTDI](https://www.ftdichip.com/Products/Cables/USBRS485.htm) and wiring it directly into a mating DB9 connector with the correct pinout.
+
+The board has been designed to be powered by the external 24V power source. The actual measurement functionalities have not been tested with USB power.
 
 ### Further Details
 See [product brief](../blob/master/board_design/iCOMOX_PB.pdf) for a summary of product features and benefits.
