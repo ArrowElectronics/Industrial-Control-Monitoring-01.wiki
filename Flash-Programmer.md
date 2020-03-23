@@ -6,6 +6,9 @@ Programming is enabled using the DAPLINK drag and drop functionality. This is su
 
 ### Compiler
 [System Workbench for STM32 IDE](https://www.st.com/en/development-tools/sw4stm32.html) was used for development. The newer CubeIDE environment is now available but only minimal testing has been done. (Please note that projects created in System Workbench for STM32 can be forward migrated to the cubeIDE, but not the other way.)
+
+The project files may be downloaded [here](https://github.com/ArrowElectronics/Industrial-Control-Monitoring-01/blob/master/embedded_firmware/AR_SDAB_STM32CubeIDE_20190827.zip).
+
 ### Onboard DAPLink device  
 - Based on Arm MBED DAPLink
 - STM32F103 CPU
