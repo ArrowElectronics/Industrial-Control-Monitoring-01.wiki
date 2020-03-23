@@ -1,4 +1,8 @@
-## Onboard DAPLink device  
+## Programming the flash on the MCU
+
+The Micro USB connector on the kit may be connected to a USB connection on a PC for flash programming. If the board is not currently powered by the J5 connection, then the board may receive power via the USB connector. Review the diagram on the main page and insure the jumper is set properly for the desired power configuration. USB power is only intended for programming purposes, not for normal operation of the board.
+
+### Onboard DAPLink device  
 - Based on Arm MBED DAPLink
 - STM32F103 CPU
 - MSC - drag-n-drop programming flash memory
