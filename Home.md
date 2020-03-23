@@ -43,6 +43,7 @@ Another possible solution is to use an adapter such as [this product from FTDI](
 The board has been designed to be powered by the external 24V power source. The board may also be programmed while receiving power from the external source. The board may also be powered by USB while programming, but this is offered only as a convenience. USB power should not be used while the board is taking measurements in normal operation.
 
 ### Further Details
+ANION TO UPDATE:
 See [product brief](../blob/master/board_design/iCOMOX_PB.pdf) for a summary of product features and benefits.
 
 ### Featured Products
