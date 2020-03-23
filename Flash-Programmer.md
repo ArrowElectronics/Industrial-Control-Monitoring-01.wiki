@@ -1,8 +1,8 @@
 ## Programming the flash on the MCU
 
-The Micro USB connector on the kit may be connected to a USB connection on a PC to program the flash of the STM32L4. If the board is not currently powered by the J5 connection, then the board may receive power via the USB connector. Review the diagram on the main page and insure the jumper is set properly for the desired power configuration. USB power is only intended for programming purposes, not for normal operation of the board.
+The Micro USB connector on the kit may be connected to a USB connection on a Windows PC to program the flash of the STM32L4. If the board is not currently powered by the J5 connection, then the board may receive power via the USB connector. Review the diagram on the main page and insure the jumper is set properly for the desired power configuration. USB power is only intended for programming purposes, not for normal operation of the board.
 
-Programming is enabled using the DAPLINK drag and drop functionality. This is supported with the secondary STM32F103 MCU.
+Programming is enabled using the DAPLINK drag and drop functionality. This is supported with the secondary STM32F103 MCU. When the USB cable is connected to a Windows PC, a new drive is enumerated with the drive label "DAPLINK." Copying a previously compiled firmware binary to this drive writes the contents to the flash of the target STM32L4 MCU. (Both .bin and .hex formats are supported.)
 
 ### Onboard DAPLink device  
 - Based on Arm MBED DAPLink
