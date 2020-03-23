@@ -8,7 +8,7 @@ The ICM-01 kit (Figure below) comprises the following four components:
 * ICM-01 Board
 * ICM-01 Firmware
 
-The following items are required to evaluate the ICM-01 kit:
+The user must provide the following items to evaluate the ICM-01 kit:
 * Micro USB Cable – Connects the ICM-01 to the USB port of a PC for the purpose of firmware programming
 * RS485-USB Virtual COM Port Cable - Allows ICM-01 to send temperature data to PC
 * K-type Thermocouples - For measuring temperature
@@ -40,7 +40,7 @@ This [SerialComm](https://www.serialcomm.com/USB_adapters/USB_converters/usb_to_
   
 Another possible solution is to use an adapter such as [this product from FTDI](https://www.ftdichip.com/Products/Cables/USBRS485.htm) and wiring it directly into a mating DB9 connector with the correct pinout.
 
-The board has been designed to be powered by the external 24V power source. The actual measurement functionalities have not been tested with USB power.
+The board has been designed to be powered by the external 24V power source. The board may also be programmed while receiving power from the external source. The board may also be powered by USB while programming, but this is offered only as a convenience. USB power should not be used while the board is taking measurements in normal operation.
 
 ### Further Details
 See [product brief](../blob/master/board_design/iCOMOX_PB.pdf) for a summary of product features and benefits.
