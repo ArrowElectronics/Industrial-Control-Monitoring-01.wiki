@@ -1,13 +1,15 @@
 # Processes of measurement 
+
+Provide the appropriate power to J5 and set the jumper as shown on the main page. Connect at least one K-type thermocouple to J2.
  
 ## Single measurement  
 
 In case of single measurement, the system performs a temperature measurement on a previously configured channel.  
 
 In order to initiate a single measurement on a given channel:  
-1. Set the system to Configuration mode using switch 1  
+1. Set the system to Configuration mode using the DIP switches as shown on the main page.  
 2. Send frame to start measurement over the RS485 channel (see [frame definitions](#Frame-definitions))  
-3. Set the system to Run mode  
+3. Set the system to Run mode using the DIP switches as shown on the main page.
 
 After returning to Run mode, the system will carry out the required measurement and transmit
 the result over RS485. 
@@ -17,11 +19,11 @@ the result over RS485.
 In case of periodic measurement, the system performs temperature measurements on a set of previously configured channels consecutively.  
 
 In order to set up periodic measurement:  
-1. Set the system to Configuration mode using switch 1  
+1. Set the system to Configuration mode using the DIP switches as shown on the main page.
 2. Send frame to enable the required set of channels (see [frame definitions](#Frame-definitions))  
 3. Send frame to set the periodic rate  
 4. Send frame to start periodic measurement  
-5. Set the system to Run mode  
+5. Set the system to Run mode using the DIP switches as shown on the main page.
   
 After returning to run mode, the system will carry out the required measurements consecutively on the enabled channels. The time delay between each measurement is the periodic rate set.  
 
