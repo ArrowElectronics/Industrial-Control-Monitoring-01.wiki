@@ -61,6 +61,6 @@ See [product brief](../blob/master/board_design/iCOMOX_PB.pdf) for a summary of 
 
 ## Reference documentation  
 * [BOM](https://github.com/ArrowElectronics/Industrial-Control-Monitoring-01/blob/master/BOM/AR_SDAB_V2p1_DEFAULT_BOM.xlsx)  
-* [Schematics](../blob/master/BOM%20and%20Schematics/Schematics-iCOMOX-Smart-Mesh.pdf)
-* [PCB CAD Layout Files](../blob/master/BOM%20and%20Schematics/Schematics-iCOMOX-Smart-Mesh.pdf)
-* [Product Brochure](../blob/master/iCOMOX_Product_Brochure.pdf)
+* [Schematics](../blob/master/schematics/AR_SDAB_V2p1_DEFAULT_SCH_2020-03-23.PDF)
+* [PCB CAD Layout Files](../blob/master/pcb_assembly_altium_source/pcb_assembly_altium_source.zip)
+* [Product Brochure](../blob/master/TBD_____________Brochure.pdf)
