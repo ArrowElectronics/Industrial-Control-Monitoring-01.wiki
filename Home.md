@@ -60,7 +60,7 @@ See [product brief](../blob/master/board_design/iCOMOX_PB.pdf) for a summary of 
 * [Flash Programmer](Flash-Programmer)
 
 ## Reference documentation  
-* [BOM](../blob/master/BOM%20and%20Schematics/COMOX-BOM.xlsx)
+* [BOM](https://github.com/ArrowElectronics/Industrial-Control-Monitoring-01/blob/master/BOM/AR_SDAB_V2p1_DEFAULT_BOM.xlsx)  
 * [Schematics](../blob/master/BOM%20and%20Schematics/Schematics-iCOMOX-Smart-Mesh.pdf)
 * [PCB CAD Layout Files](../blob/master/BOM%20and%20Schematics/Schematics-iCOMOX-Smart-Mesh.pdf)
 * [Product Brochure](../blob/master/iCOMOX_Product_Brochure.pdf)
