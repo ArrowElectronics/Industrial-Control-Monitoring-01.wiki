@@ -16,7 +16,7 @@ The user must provide the following items to evaluate the ICM-01 kit:
 
 ### Product Image
 <p align="center"><img src="https://github.com/ArrowElectronics/Industrial-Control-Monitoring-01/blob/master/Images/Top_assembly_with_descriptions_Mar26.jpg" ></p>
-<br><b align="center">Figure: ICM-01 kit</b>
+<b align="center">Figure: ICM-01 kit  
 
 <br>
 
