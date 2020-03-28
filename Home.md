@@ -55,7 +55,7 @@ See [product brief](../blob/master/board_design/iCOMOX_PB.pdf) for a summary of 
 [Analog Devices LT3045](https://www.arrow.com/en/products/search?cat=&q=LT3045&r=true): 20V, 500mA, Ultralow Noise, Ultrahigh PSRR Linear Regulator  
 [Analog Devices LTC2983](https://www.arrow.com/en/products/search?cat=&q=LTC2983&r=true): Multi-Sensor High Accuracy Digital Temperature Measurement System  
 [Analog Devices ADM2687](https://www.arrow.com/en/products/search?cat=&q=ADM2687&r=true): 500 kbps, 5 kV rms Signal & Power Isolated RS-485 Transceiver with ±15 kV ESD Protection  
-[STMicro STM32F103](https://www.arrow.com/en/products/search?q=STM32F103&cat=&r=true&promoGroupLevel=main&filters=Manufacturer_name:STMicroelectronics;): Medium-density performance line ARM®-based 32-bit MCU    
+[STMicro STM32F103](https://www.arrow.com/en/products/search?q=STM32F103&cat=&r=true&promoGroupLevel=main&filters=Manufacturer_name:STMicroelectronics;): Medium-density performance line ARM®<sup>®</sup>-based 32-bit MCU    
 [STMicro STM32L443](https://www.arrow.com/en/products/search?cat=&q=STM32L443&r=true): Ultra-low-power Arm® Cortex®-M4 32-bit MCU+FPU  
 
 ## Next Steps
