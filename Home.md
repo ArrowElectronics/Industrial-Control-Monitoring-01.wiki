@@ -9,7 +9,7 @@ The ICM-01 kit (Figure below) comprises the following four components:
 * ICM-01 Firmware
 
 The user must provide the following items to evaluate the ICM-01 kit:
-* Micro USB Cable – Connects the ICM-01 to the USB port of a PC for the purpose of firmware programming
+* Micro USB Cable - Connects the ICM-01 to the USB port of a PC for the purpose of firmware programming
 * RS485-USB Virtual COM Port Cable - Allows ICM-01 to send temperature data to PC
 * K-type Thermocouples - For measuring temperature
 * PC Serial Terminal Software
@@ -55,8 +55,8 @@ See [product brief](../blob/master/board_design/iCOMOX_PB.pdf) for a summary of 
 [Analog Devices LT3045](https://www.arrow.com/en/products/search?cat=&q=LT3045&r=true): 20V, 500mA, Ultralow Noise, Ultrahigh PSRR Linear Regulator  
 [Analog Devices LTC2983](https://www.arrow.com/en/products/search?cat=&q=LTC2983&r=true): Multi-Sensor High Accuracy Digital Temperature Measurement System  
 [Analog Devices ADM2687](https://www.arrow.com/en/products/search?cat=&q=ADM2687&r=true): 500 kbps, 5 kV rms Signal & Power Isolated RS-485 Transceiver with ±15 kV ESD Protection  
-[STMicro STM32F103](https://www.arrow.com/en/products/search?q=STM32F103&cat=&r=true&promoGroupLevel=main&filters=Manufacturer_name:STMicroelectronics;): Medium-density performance line ARM®<sup>®</sup>-based 32-bit MCU    
-[STMicro STM32L443](https://www.arrow.com/en/products/search?cat=&q=STM32L443&r=true): Ultra-low-power Arm® Cortex®-M4 32-bit MCU+FPU  
+[STMicro STM32F103](https://www.arrow.com/en/products/search?q=STM32F103&cat=&r=true&promoGroupLevel=main&filters=Manufacturer_name:STMicroelectronics;): Medium-density performance line ARM<sup>®</sup><sup>®</sup>-based 32-bit MCU    
+[STMicro STM32L443](https://www.arrow.com/en/products/search?cat=&q=STM32L443&r=true): Ultra-low-power Arm<sup>®</sup> Cortex®-M4 32-bit MCU+FPU  
 
 ## Next Steps
 * [Quick Start](Quick-Start)
