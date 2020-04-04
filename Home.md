@@ -44,8 +44,7 @@ Another possible solution is to use an adapter such as [this product from FTDI](
 The board has been designed to be powered by the external 24V power source. The board may also be programmed while receiving power from the external source. The board may also be powered by USB while programming, but this is offered only as a convenience. USB power should not be used while the board is taking measurements in normal operation.
 
 ### Further Details
-ANION TO UPDATE:
-See [product brief](../blob/master/board_design/iCOMOX_PB.pdf) for a summary of product features and benefits.
+See [product brief](../blob/master/Product%20Brief/ICM-01_PB.pdf) for a summary of product features and benefits.
 
 ### Featured Products
 [Analog Devices ADUM4160](https://www.arrow.com/en/products/search?cat=&q=ADUM4160&r=true): Full/Low Speed USB Digital Isolator  
@@ -63,7 +62,7 @@ See [product brief](../blob/master/board_design/iCOMOX_PB.pdf) for a summary of 
 * [Flash Programmer](Flash-Programmer)
 
 ## Reference documentation  
-* [BOM](https://github.com/ArrowElectronics/Industrial-Control-Monitoring-01/blob/master/BOM/AR_SDAB_V2p1_DEFAULT_BOM.xlsx)  
+* [BOM](../blob/master/BOM/AR_SDAB_V2p1_DEFAULT_BOM.xlsx)  
 * [Schematics](../blob/master/schematics/AR_SDAB_V2p1_DEFAULT_SCH_2020-03-23.PDF)
 * [PCB CAD Layout Files](../blob/master/pcb_assembly_altium_source/pcb_assembly_altium_source.zip)
 * [Product Brochure](../blob/master/TBD_____________Brochure.pdf)
