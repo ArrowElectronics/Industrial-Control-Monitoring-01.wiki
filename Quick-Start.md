@@ -1,6 +1,12 @@
 # Processes of measurement 
 
-Provide the appropriate power to J5 and set the jumper as shown on the main page. Connect at least one K-type thermocouple to J2.
+There are two methods of operation: Default Method, User Defined Method. For either method you must provide the appropriate power to J5 and set the jumper as shown on the main page to set J5 as the power source.
+
+## Default Method
+The Default Method offers a specific type of measurement and requires no further user configuration. The measurement requires a K-type thermocouple connected across channels 1 and 2 (by connecting to the appropriate pins on J2). The Default Method also enables cold-junction compensation using an on-board RTC which is by default connected to channels 17, 18, 19, and 20. The temperature is measured periodically every 2 seconds.
+
+## User Defined Method
+The User Defined Method allows the user to configure the sensor IC as desired using the channels for virtually any functionality supported by the sensor IC. Because channels 17 - 20 are allocated for the on-board RTC you must remove the resistors as shown in the image below. ANION INSERT IMAGE.
  
 ## Single measurement  
 
