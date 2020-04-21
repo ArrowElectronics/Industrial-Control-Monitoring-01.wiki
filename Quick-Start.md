@@ -1,21 +1,21 @@
-# Processes of measurement
+# Demo Experiences
 
-There are two methods of operation: Default Method, User Defined Method. For either method you must provide the appropriate power to J5 and set the jumper as shown on the main page to set J5 as the power source.
+There are two Demo Experiences: Default Experience, User Defined Experience. For either experience you must provide the appropriate power to J5 and set the jumper as shown on the main page to set J5 as the power source.
 
-## Default Method
-The Default Method offers a specific type of measurement and requires no further user configuration. The measurement requires a K-type thermocouple connected across channels 1 and 2 (by connecting to the appropriate pins on J2). The Default Method also enables cold-junction compensation using an on-board RTC which is by default connected to channels 17, 18, 19, and 20. The temperature is measured periodically every 2 seconds.
+## Default Experience
+The Default Experience offers a specific type of measurement and requires no further user configuration. The measurement requires a K-type thermocouple connected across channels 1 and 2 (by connecting to the appropriate pins on J2). The Default Experience also enables cold-junction compensation using an on-board RTC which is by default connected to channels 17, 18, 19, and 20. The temperature is measured periodically every 2 seconds.
 
-## User Defined Method
-The User Defined Method allows the user to configure the sensor IC as desired using the channels for virtually any functionality supported by the sensor IC. See [Channel 17-20 Connectivity](#Channel-17-20-Connectivity) below for more details on making these channels generically available in the User Defined Method. To use the User Defined Method you must first configure the board by sending a series of frames via the serial connection.
+## User Defined Experience
+The User Defined Experience allows the user to configure the sensor IC as desired using the channels for virtually any functionality supported by the sensor IC. See [Channel 17-20 Connectivity](#Channel-17-20-Connectivity) below for more details on making these channels generically available in the User Defined Experience. In User Defined Experience you must first configure the board by sending a series of frames via the serial connection.
 
 # Modes of Operation
-The mode is set by DIP switches as shown in the image on the main page. There are three modes: Run Mode, Configuration Mode, and Auto Mode.
+The operation mode is set by DIP switches as shown in the image on the main page. There are three modes: Configuration Mode, Auto Mode, and Run Mode.
 
 ## Configuration Mode
-This mode is only used in the User Defined Method. In this mode, the user sends frames to the board via a serial connection. During this mode the user may configure board parameters such as channel configuration, sample rate, and Measurement Style. These configuration parameters persist either until the board loses power, until the parameters are rewritten by sending further serial frames, or until the Auto Mode is entered.
+This mode is only used in the User Defined Experience. In this mode, the user sends frames to the board via a serial connection. During this mode the user may configure board parameters such as channel configuration, sample rate, and Measurement Style. These configuration parameters persist either until the board loses power, until the parameters are rewritten by sending further serial frames, or until the Auto Mode is entered.
 
 ## Auto Mode
-This mode is only used in the Default Method. The user must merely toggle into the Auto Mode and then the board becomes immediately configured for the Default Method. At this point the user can toggle to Run Mode and start measurement.
+This mode is only used in the Default Experience. The user must merely toggle into the Auto Mode and then the board becomes immediately configured for the Default Experience. At this point the user can toggle to Run Mode and start measurement.
 
 ## Run Mode
 In this mode, the board takes one or more measurements and sends the results across the serial connection. The operation in Run Mode depends on how the board was previously configured either in Configuration Mode or Auto Mode.
