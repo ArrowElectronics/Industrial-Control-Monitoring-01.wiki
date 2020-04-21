@@ -15,7 +15,7 @@ The operation mode is set by DIP switches as shown in the image on the main page
 This mode is only used in the User Defined Experience. In this mode, the user sends frames to the board via a serial connection. During this mode the user may configure board parameters such as channel configuration, sample rate, and Measurement Style. These configuration parameters persist either until the board loses power, until the parameters are rewritten by sending further serial frames, or until the Auto Mode is entered.
 
 ## Auto Mode
-This mode is only used in the Default Experience. The user must merely toggle into the Auto Mode and then the board becomes immediately configured for the Default Experience. At this point the user can toggle to Run Mode and start measurement.
+This mode is only used in the Default Experience. The user must merely toggle into the Auto Mode and then immediately the board becomes automatically configured for the Default Experience. At this point the user can toggle to Run Mode and start measurement.
 
 ## Run Mode
 In this mode, the board takes one or more measurements and sends the results across the serial connection. The operation in Run Mode depends on how the board was previously configured either in Configuration Mode or Auto Mode.
