@@ -9,15 +9,17 @@ The Default Method offers a specific type of measurement and requires no further
 The User Defined Method allows the user to configure the sensor IC as desired using the channels for virtually any functionality supported by the sensor IC. See [Channel 17-20 Connectivity](#Channel-17-20-Connectivity) below for more details on making these channels generically available in the User Defined Method. To use the User Defined Method you must first configure the board by sending a series of frames via the serial connection.
 
 # Modes of Operation
-The mode is set by DIP switches as shown in the image on the main page.
-
-## Run Mode
-This mode is used for both types of measurement processes. In this mode, the board takes one or more measurements and sends the results across the serial connection.
+The mode is set by DIP switches as shown in the image on the main page. There are three modes: Run Mode, Configuration Mode, and Auto Mode.
 
 ## Configuration Mode
-This mode is only used in the User Defined Method. In this mode, the user sends frames to the board via a serial connection.
+This mode is only used in the User Defined Method. In this mode, the user sends frames to the board via a serial connection. During this mode the user may configure board parameters such as channel configuration, sample rate, and Measurement Style. These configuration parameters persist either until the board loses power, until the parameters are rewritten by sending further serial frames, or until the Auto Mode is entered.
 
 ## Auto Mode
+This mode is only used in the Default Method. The user must merely toggle into the Auto Mode and then the board becomes immediately configured for the Default Method. At this point the user can toggle to Run Mode and start measurement.
+
+## Run Mode
+In this mode, the board takes one or more measurements and sends the results across the serial connection. The operation in Run Mode depends on how the board was previously configured either in Configuration Mode or Auto Mode.
+
 
 # Styles of measurement
 
