@@ -47,7 +47,7 @@ Every frame begins with the operation code byte, which identifies the frame. Dep
 |--------|------|--------|
 | 0xF0 | RAW_CH_CONFIG | Configuration Frame from User PC |
 | 0xF1 | ENABLE_PERIODIC_CH | Configuration Frame from User PC |
-| 0xF2 | SAMPLE_RATE | Configuration Frame from User PC |
+| 0xF2 | PERIODIC_SAMPLE_RATE | Configuration Frame from User PC |
 | 0xF3 | START_SINGLE_MEAS | Configuration Frame from User PC |
 | 0xF4 | START_PERIODIC_MEAS | Configuration Frame from User PC |
 | 0xF5 | STOP_PERIODIC_MEAS | Configuration Frame from User PC |
@@ -82,7 +82,7 @@ EN4-EN1 bytes identify channels to be enabled or disabled. The bytes follow big-
 For example, the frame for enabling channels 1, 2, 7, 8, and 16 is:
 0xF1 0x00 0x00 0x80 0xC3
 
-**SAMPLE_RATE**  
+**PERIODIC_SAMPLE_RATE**  
 Configures the frequency of periodic measurement.
 
 ![](https://github.com/ArrowElectronics/Industrial-Control-Monitoring-01/blob/master/Images/Sample_Rate.PNG)    
@@ -149,7 +149,25 @@ Using a USB to RS485 serial converter allows direct configuration of the measure
 
 ![](https://github.com/ArrowElectronics/Industrial-Control-Monitoring-01/blob/master/Images/Frames_in_Terminal_Emulator.PNG)     
 
-**Figure: Received and transmitted frames in terminal emulator** 
+**Figure: Received and transmitted frames in terminal emulator**
+
+Here is a summary of the steps to execute a single measurement:
+1. Set the system to Configuration mode using DIP switches
+2. Send RAW_CH_CONFIG to configure the desired channel.
+3. Send START_SINGLE_MEAS frame to start measurement over the RS485 channel
+4. Set the system to Run mode.
+
+After returning to Run mode, the system will carry out the required measurement and transmit the result over the serial connection.
+
+Here is a summary of the steps to execute periodic measurements:
+1. Set the system to Configuration mode using DIP switches
+2. Send RAW_CH_CONFIG to configure the desired channels.
+3. Send ENABLE_PERIODIC_CH frame to enable the required set of channels
+4. Send PERIODIC_SAMPLE_RATE frame to set the periodic rate
+5. Send START_PERIODIC_MEAS frame to start periodic measurement
+6. Set the system to Run mode.
+After returning to run mode, the system will carry out the required measurements consecutively
+on the enabled channels. The time delay between each measurement is the periodic rate set.
 
 ## Channel 17-20 Connectivity
 All channels 1-20 are brought out to the header on the board. However Channels 17-20 are also connected to the on-board RTD. This is because the Default Experience uses an RTD for cold junction compensation. This RTD connection is enabled by default, disallowing connections to channels 17-20 from the header. To connect external signals to these channels via the header you must remove the components as shown in the image below. ANION INSERT IMAGE.
