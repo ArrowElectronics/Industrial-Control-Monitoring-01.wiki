@@ -26,40 +26,6 @@ Auto Mode is only used in the Default Experience. The user merely toggles into t
 ## Run Mode
 In Run Mode, the board takes one or more measurements and sends the results across the serial connection. The operation in Run Mode depends on how the board was previously configured either in Configuration Mode or Auto Mode.
 
-
-# Methods of measurement
-
-There are two methods of measurement: single Measurement and periodic measurement. In the User Defined Experience the user can configure the board to use either method of measurement. The Default Experience is pre-configured to use the periodic measurement method.
-
-## Single measurement method
-
-In the single measurement method, the system performs a single measurement of each the enabled channels.  
-
-In order to initiate a single measurement on a given channel:  
-1. Set the system to Configuration mode using the DIP switches as shown on the main page.  
-2. Send frame to start measurement over the RS485 channel (see [frame definitions](#Frame-definitions))  
-3. Set the system to Run mode using the DIP switches as shown on the main page.
-
-After returning to Run mode, the system will carry out the required measurement and transmit
-the result over RS485. 
-
-## Periodic measurement  
-
-In case of periodic measurement, the system performs temperature measurements on a set of previously configured channels consecutively.  
-
-In order to set up periodic measurement:  
-1. Set the system to Configuration mode using the DIP switches as shown on the main page.
-2. Send frame to enable the required set of channels (see [frame definitions](#Frame-definitions))  
-3. Send frame to set the periodic rate  
-4. Send frame to start periodic measurement  
-5. Set the system to Run mode using the DIP switches as shown on the main page.
-  
-After returning to run mode, the system will carry out the required measurements consecutively on the enabled channels. The time delay between each measurement is the periodic rate set.  
-
-## Default configuration  
-
-The default configuration of the data acquisition system executes periodic measurements with a period of 2 seconds. Measurements are carried out on a K-type thermocouple connected between channels 1 and 2, with cold junction compensation based on the measurements of the mounted RTD on channels 17 to 20.  
-
 # RS485 protocol specification  
 
 ## Physical layer 
