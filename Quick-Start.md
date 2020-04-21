@@ -60,7 +60,7 @@ A detailed description of the possible communication frames is the following.
 
 ### Configuration frames  
 
-Configuration frames are received by the evaluation system while it is in Configuration mode. In case of sending incorrect configuration data, the frames may be retransmitted to correct. Auto mode may be used as an operational starting point.  
+Configuration frames are received by the ICM-01 board while it is in Configuration Mode. In case of sending incorrect configuration data, the frames may be retransmitted to correct. Auto mode may be used as an operational starting point and in that case it is unnecessary to send any configuration frames.  
 
 **RAW_CH_CONFIG**  
 Configure a channel of the LTC2983 temperature measurement system.  
@@ -108,7 +108,7 @@ Initiate single measurement of a single channel.
 CH identifies the channel to be configured and is sent as a binary coded unsigned integer number in the range of 1 to 20. The measurement will take place as soon as the DIP switches are toggled back to Run Mode.
 
 **START_PERIODIC_MEAS**  
-Start periodic measurement on previously configured and enabled channels, with previously configured time period. The measurements do not actually start until the DIP switches are toggled back to Run Mode. 
+Start periodic measurement on previously configured and enabled channels, with previously configured time period. The measurements start taking place on a periodic basis as soon as the DIP switches are toggled back to Run Mode. 
 
 ![](https://github.com/ArrowElectronics/Industrial-Control-Monitoring-01/blob/master/Images/Start_Periodic.PNG)  
 
@@ -130,7 +130,7 @@ Temperature results. The system transmits the measured temperature in degrees C,
 
 ![](https://github.com/ArrowElectronics/Industrial-Control-Monitoring-01/blob/master/Images/Meas_Results.PNG)     
 
-CH identifies the channel corresponding to the measurement result.  
+When in the User Defined Experience, CH identifies the channel corresponding to the measurement result. When in the Default Experience, CH always equals 2.
 
 T4-T1 hold the measured temperature value. The bytes follow big-endian order, the first bit of T4 is bit 31, the last bit of T1 is bit 0. The value is in Q22.10, two’s complement format, where the upper 22 bits are the integer part, and the lower 10 bits are the fractional part.  
 
@@ -152,4 +152,4 @@ Using a USB to RS485 serial converter allows direct configuration of the measure
 **Figure: Received and transmitted frames in terminal emulator** 
 
 ## Channel 17-20 Connectivity
-Channels 17 - 20 are connected to the on-board RTC as well as the header. The RTC connection is enabled by default. To connect external signals to these channels via the header you must remove the resistors as shown in the image below. ANION INSERT IMAGE.
+All channels 1-20 are brought out to the header on the board. However Channels 17-20 are also connected to the on-board RTD. This is because the Default Experience uses an RTD for cold junction compensation. This RTD connection is enabled by default, disallowing connections to channels 17-20 from the header. To connect external signals to these channels via the header you must remove the components as shown in the image below. ANION INSERT IMAGE.
