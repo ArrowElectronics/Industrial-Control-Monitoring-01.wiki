@@ -43,16 +43,16 @@ The configuration data, and measurement results are transmitted bytewise in raw 
 
 Every frame begins with the operation code byte, which identifies the frame. Depending on the frame, a variable number of data bytes may follow. See the opcode bytes in the Table below.  
 
-| Opcode | Name |
-|--------|------|
-| 0xF0 | RAW_CH_CONFIG |
-| 0xF1 | ENABLE_CH |
-| 0xF2 | SAMPLE_RATE |
-| 0xF3 | START_MEAS |
-| 0xF4 | START_PERIODIC |
-| 0xF5 | STOP_PERIODIC |
-| 0xF6 | MEAS_RESULTS |
-| 0xF7 | MEAS_ERROR |
+| Opcode | Name | Sender |
+|--------|------|--------|
+| 0xF0 | RAW_CH_CONFIG | User PC |
+| 0xF1 | ENABLE_CH | User PC |
+| 0xF2 | SAMPLE_RATE | User PC |
+| 0xF3 | START_SINGLE_MEAS | User PC |
+| 0xF4 | START_PERIODIC_MEAS | User PC |
+| 0xF5 | STOP_PERIODIC_MEAS | User PC |
+| 0xF6 | MEAS_RESULTS | ICM-01 |
+| 0xF7 | MEAS_ERROR | ICM-01 |
 
 **Table: Opcode Names**  
 
@@ -77,7 +77,10 @@ Enable a set of channels for periodic measurement.
 ![](https://github.com/ArrowElectronics/Industrial-Control-Monitoring-01/blob/master/Images/Enable_CH.PNG)  
     
 
-EN4-EN1 bytes identify channels to be enabled or disabled. The bytes follow big-endian order, the first bit of EN4 is bit 31, the last bit of EN1 is bit 0. Bits 31-20 are unused. Writing ‘1’ in bit n enables channel (n+1) of the measurement system. Writing ‘0’ in bit n disables channel (n+1) of the measurement system.  
+EN4-EN1 bytes identify channels to be enabled or disabled. The bytes follow big-endian order, the first bit of EN4 is bit 31, the last bit of EN1 is bit 0. Bits 31-20 are unused. Writing ‘1’ in bit n enables channel (n+1) of the measurement system. Writing ‘0’ in bit n disables channel (n+1) of the measurement system.
+
+For example, the frame for enabling channels 1, 2, 7, 8, and 16 is:
+0xF1 0x00 0x00 0x80 0xC3
 
 **SAMPLE_RATE**  
 Configures the frequency of periodic measurement.
