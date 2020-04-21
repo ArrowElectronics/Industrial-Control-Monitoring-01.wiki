@@ -46,7 +46,7 @@ Every frame begins with the operation code byte, which identifies the frame. Dep
 | Opcode | Name | Type |
 |--------|------|--------|
 | 0xF0 | RAW_CH_CONFIG | Configuration Frame from User PC |
-| 0xF1 | ENABLE_CH | Configuration Frame from User PC |
+| 0xF1 | ENABLE_PERIODIC_CH | Configuration Frame from User PC |
 | 0xF2 | SAMPLE_RATE | Configuration Frame from User PC |
 | 0xF3 | START_SINGLE_MEAS | Configuration Frame from User PC |
 | 0xF4 | START_PERIODIC_MEAS | Configuration Frame from User PC |
@@ -67,12 +67,12 @@ Configure a channel of the LTC2983 temperature measurement system.
 
 ![](https://github.com/ArrowElectronics/Industrial-Control-Monitoring-01/blob/master/Images/Raw_CH_Config.PNG)  
 
-CH identifies the channel to be configured, binary coded unsigned integer number in the range of 1 to 20.  
+CH identifies the channel to be configured and is sent as a binary coded unsigned integer number in the range of 1 to 20.  
 
-B4-B1 contain the 32 bits of configuration flags used to configure the given channel. The bytes follow big-endian order, the first bit of B4 is bit 31, the last bit of B1 is bit 0. See the [datasheet](https://www.analog.com/media/en/technical-documentation/data-sheets/2983fc.pdf) for the meaning and function of individual configuration bits.  
+B4-B1 contain the 32 bits of configuration flags used to configure the given channel. The bytes follow big-endian order, the first bit of B4 is bit 31, the last bit of B1 is bit 0. See the [datasheet](https://www.analog.com/media/en/technical-documentation/data-sheets/2983fc.pdf) for the meaning and function of individual configuration bits. Look for Table 4, Channel Assignment Data.
 
-**ENABLE_CH**  
-Enable a set of channels for periodic measurement.  
+**ENABLE_PERIODIC_CH**  
+Enable a set of channels for measurement.  
 
 ![](https://github.com/ArrowElectronics/Industrial-Control-Monitoring-01/blob/master/Images/Enable_CH.PNG)  
     
@@ -87,7 +87,7 @@ Configures the frequency of periodic measurement.
 
 ![](https://github.com/ArrowElectronics/Industrial-Control-Monitoring-01/blob/master/Images/Sample_Rate.PNG)    
 
-SR identifies the time period between consecutive measurements. The valid SR values and the corresponding time periods are listed in the Table below.  
+SR identifies the time period between consecutive measurements. For example, if four channels are enabled with a sample rate of two seconds, then it will take eight seconds to sample all for channels before starting over again with the first enabled channel. The valid SR values and the corresponding time periods are listed in the Table below.  
 
 | SR value | Time period |
 |----------|-------------|
@@ -100,21 +100,21 @@ SR identifies the time period between consecutive measurements. The valid SR val
 
 **Table: Sample rates**  
 
-**START_MEAS**  
-Initiate single measurement.  
+**START_SINGLE_MEAS**  
+Initiate single measurement of a single channel.
 
 ![](https://github.com/ArrowElectronics/Industrial-Control-Monitoring-01/blob/master/Images/Start_Meas.PNG)     
 
-CH identifies the channel to be measured, binary coded unsigned integer number in the range of 1 to 20.  
+CH identifies the channel to be configured and is sent as a binary coded unsigned integer number in the range of 1 to 20. The measurement will take place as soon as the DIP switches are toggled back to Run Mode.
 
-**START_PERIODIC**  
-Start periodic measurement on previously configured and enabled channels, with previously configured time period.  
+**START_PERIODIC_MEAS**  
+Start periodic measurement on previously configured and enabled channels, with previously configured time period. The measurements do not actually start until the DIP switches are toggled back to Run Mode. 
 
 ![](https://github.com/ArrowElectronics/Industrial-Control-Monitoring-01/blob/master/Images/Start_Periodic.PNG)  
 
 Single byte transaction.  
 
-**STOP_PERIODIC**  
+**STOP_PERIODIC_MEAS**  
 Stop periodic measurement.  
 
 ![](https://github.com/ArrowElectronics/Industrial-Control-Monitoring-01/blob/master/Images/Stop_Periodic.PNG)     
