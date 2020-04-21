@@ -24,7 +24,7 @@ Configuration Mode is only used in the User Defined Experience. In this mode, th
 Auto Mode is only used in the Default Experience. The user merely toggles into the Auto Mode and then immediately the board becomes automatically configured for the Default Experience. At this point the user can toggle to Run Mode and start measurement.
 
 ## Run Mode
-In Run Mode, the board takes one or more measurements and sends the results across the serial connection. The operation in Run Mode depends on how the board was previously configured either in Configuration Mode or Auto Mode.
+In Run Mode, the board takes one or more measurements and sends the results across the serial connection. The operation in Run Mode depends on how the board was previously configured either in Configuration Mode or Auto Mode. Note that in Run Mode the board outputs measurement data over the serial connection. The user should not send any frames to the board as any incoming serial frames will be ignored in Run Mode.
 
 # RS485 protocol specification  
 
