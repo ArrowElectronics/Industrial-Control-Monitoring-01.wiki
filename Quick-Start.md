@@ -29,7 +29,7 @@ In case of periodic measurement, the system performs temperature measurements on
 
 In order to set up periodic measurement:  
 1. Set the system to Configuration mode using the DIP switches as shown on the main page.
-2. Send frame to enable the required set of channels (see [frame definitions](#Frame-definitions))  
+2. Send frame to enable the required set of channels (see [frame definitions1](#Frame-definitions))  
 3. Send frame to set the periodic rate  
 4. Send frame to start periodic measurement  
 5. Set the system to Run mode using the DIP switches as shown on the main page.
