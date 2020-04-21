@@ -43,16 +43,16 @@ The configuration data, and measurement results are transmitted bytewise in raw 
 
 Every frame begins with the operation code byte, which identifies the frame. Depending on the frame, a variable number of data bytes may follow. See the opcode bytes in the Table below.  
 
-| Opcode | Name | Sender |
+| Opcode | Name | Type |
 |--------|------|--------|
-| 0xF0 | RAW_CH_CONFIG | User PC |
-| 0xF1 | ENABLE_CH | User PC |
-| 0xF2 | SAMPLE_RATE | User PC |
-| 0xF3 | START_SINGLE_MEAS | User PC |
-| 0xF4 | START_PERIODIC_MEAS | User PC |
-| 0xF5 | STOP_PERIODIC_MEAS | User PC |
-| 0xF6 | MEAS_RESULTS | ICM-01 |
-| 0xF7 | MEAS_ERROR | ICM-01 |
+| 0xF0 | RAW_CH_CONFIG | Configuration Frame from User PC |
+| 0xF1 | ENABLE_CH | Configuration Frame from User PC |
+| 0xF2 | SAMPLE_RATE | Configuration Frame from User PC |
+| 0xF3 | START_SINGLE_MEAS | Configuration Frame from User PC |
+| 0xF4 | START_PERIODIC_MEAS | Configuration Frame from User PC |
+| 0xF5 | STOP_PERIODIC_MEAS | Configuration Frame from User PC |
+| 0xF6 | MEAS_RESULTS | Result Frame from ICM-01 |
+| 0xF7 | MEAS_ERROR | Result Frame from ICM-01 |
 
 **Table: Opcode Names**  
 
