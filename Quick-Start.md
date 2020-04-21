@@ -6,26 +6,34 @@ There are two Demo Experiences: Default Experience, User Defined Experience. For
 The Default Experience offers a specific type of measurement and requires no further user configuration. The measurement requires a K-type thermocouple connected across channels 1 and 2 (by connecting to the appropriate pins on J2). The Default Experience also enables cold-junction compensation using an on-board RTC which is by default connected to channels 17, 18, 19, and 20. The temperature is measured periodically every 2 seconds.
 
 ## User Defined Experience
-The User Defined Experience allows the user to configure the sensor IC as desired using the channels for virtually any functionality supported by the sensor IC. See [Channel 17-20 Connectivity](#Channel-17-20-Connectivity) below for more details on making these channels generically available in the User Defined Experience. In User Defined Experience you must first configure the board by sending a series of frames via the serial connection.
+The User Defined Experience allows the user to configure the sensor IC as desired using the channels for virtually any functionality supported by the sensor IC. See [Channel 17-20 Connectivity](#Channel-17-20-Connectivity) below for more details on making these channels generically available in the User Defined Experience. In User Defined Experience you must first configure the board by sending a series of frames via the serial connection. The steps are as follows:
+
+1. Set the system to Configuration mode using the DIP switches as shown on the main page.  
+2. Send the necessary configuration frames over the RS485 channel (see [frame definitions](#Frame-definitions))  
+3. Set the system to Run mode using the DIP switches as shown on the main page.
+
+Once returning to Run mode, the system will carry out the required measurement and transmit results over RS485.
 
 # Modes of Operation
 The operation mode is set by DIP switches as shown in the image on the main page. There are three modes: Configuration Mode, Auto Mode, and Run Mode.
 
 ## Configuration Mode
-This mode is only used in the User Defined Experience. In this mode, the user sends frames to the board via a serial connection. During this mode the user may configure board parameters such as channel configuration, sample rate, and Measurement Style. These configuration parameters persist either until the board loses power, until the parameters are rewritten by sending further serial frames, or until the Auto Mode is entered.
+Configuration Mode is only used in the User Defined Experience. In this mode, the user sends frames to the board via a serial connection. During this mode the user may configure board parameters such as channel configuration, sample rate, and measurement method. These configuration parameters persist either until the board loses power, until the parameters are rewritten by sending further serial frames, or until the Auto Mode is entered.
 
 ## Auto Mode
-This mode is only used in the Default Experience. The user must merely toggle into the Auto Mode and then immediately the board becomes automatically configured for the Default Experience. At this point the user can toggle to Run Mode and start measurement.
+Auto Mode is only used in the Default Experience. The user merely toggles into the Auto Mode and then immediately the board becomes automatically configured for the Default Experience. At this point the user can toggle to Run Mode and start measurement.
 
 ## Run Mode
-In this mode, the board takes one or more measurements and sends the results across the serial connection. The operation in Run Mode depends on how the board was previously configured either in Configuration Mode or Auto Mode.
+In Run Mode, the board takes one or more measurements and sends the results across the serial connection. The operation in Run Mode depends on how the board was previously configured either in Configuration Mode or Auto Mode.
 
 
-# Styles of measurement
+# Methods of measurement
 
-## Single measurement  
+There are two methods of measurement: single Measurement and periodic measurement. In the User Defined Experience the user can configure the board to use either method of measurement. The Default Experience is pre-configured to use the periodic measurement method.
 
-In case of single measurement, the system performs a temperature measurement on a previously configured channel.  
+## Single measurement method
+
+In the single measurement method, the system performs a single measurement of each the enabled channels.  
 
 In order to initiate a single measurement on a given channel:  
 1. Set the system to Configuration mode using the DIP switches as shown on the main page.  
