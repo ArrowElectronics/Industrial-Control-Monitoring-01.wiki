@@ -1,4 +1,4 @@
-# Processes of measurement 
+# Processes of measurement
 
 There are two methods of operation: Default Method, User Defined Method. For either method you must provide the appropriate power to J5 and set the jumper as shown on the main page to set J5 as the power source.
 
@@ -6,11 +6,21 @@ There are two methods of operation: Default Method, User Defined Method. For eit
 The Default Method offers a specific type of measurement and requires no further user configuration. The measurement requires a K-type thermocouple connected across channels 1 and 2 (by connecting to the appropriate pins on J2). The Default Method also enables cold-junction compensation using an on-board RTC which is by default connected to channels 17, 18, 19, and 20. The temperature is measured periodically every 2 seconds.
 
 ## User Defined Method
-The User Defined Method allows the user to configure the sensor IC as desired using the channels for virtually any functionality supported by the sensor IC. See [Channel 17-20 Connectivity](#Channel-17-20-Connectivity) below for more details on making these channels generically available in the User Defined Method.
+The User Defined Method allows the user to configure the sensor IC as desired using the channels for virtually any functionality supported by the sensor IC. See [Channel 17-20 Connectivity](#Channel-17-20-Connectivity) below for more details on making these channels generically available in the User Defined Method. To use the User Defined Method you must first configure the board by sending a series of frames via the serial connection.
 
+# Modes of Operation
+The mode is set by DIP switches as shown in the image on the main page.
 
-Because channels 17 - 20 are allocated for the on-board RTC you must remove the resistors as shown in the image below. ANION INSERT IMAGE.
- 
+## Run Mode
+This mode is used for both types of measurement processes. In this mode, the board takes one or more measurements and sends the results across the serial connection.
+
+## Configuration Mode
+This mode is only used in the User Defined Method. In this mode, the user sends frames to the board via a serial connection.
+
+## Auto Mode
+
+# Styles of measurement
+
 ## Single measurement  
 
 In case of single measurement, the system performs a temperature measurement on a previously configured channel.  
@@ -163,4 +173,4 @@ Using a USB to RS485 serial converter allows direct configuration of the measure
 **Figure: Received and transmitted frames in terminal emulator** 
 
 ## Channel 17-20 Connectivity
-Channels 17 - 20 are connected to the on-board RTC as well as the header for external use. The RTC connection is enabled by default. To connect external signals to these channels via the header you must remove the resistors as shown in the image below. ANION INSERT IMAGE.
+Channels 17 - 20 are connected to the on-board RTC as well as the header. The RTC connection is enabled by default. To connect external signals to these channels via the header you must remove the resistors as shown in the image below. ANION INSERT IMAGE.
