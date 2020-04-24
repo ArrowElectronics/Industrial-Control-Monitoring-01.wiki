@@ -152,20 +152,21 @@ Using a USB to RS485 serial converter allows direct configuration of the measure
 **Figure: Received and transmitted frames in terminal emulator**
 
 Here is a summary of the steps to execute a single measurement:
-1. Set the system to Configuration mode using DIP switches
+1. Set the system to Configuration mode using DIP switches.
 2. Send RAW_CH_CONFIG to configure the desired channel.
-3. Send START_SINGLE_MEAS frame to start measurement over the RS485 channel
-4. Set the system to Run mode.
+3. Send START_SINGLE_MEAS frame to start measurement over the RS485 channel.
+4. Set the system to Run mode using DIP switches.
 
 After returning to Run mode, the system will carry out the required measurement and transmit the result over the serial connection.
 
 Here is a summary of the steps to execute periodic measurements:
-1. Set the system to Configuration mode using DIP switches
+1. Set the system to Configuration mode using DIP switches.
 2. Send RAW_CH_CONFIG to configure the desired channels.
-3. Send ENABLE_PERIODIC_CH frame to enable the required set of channels
-4. Send PERIODIC_SAMPLE_RATE frame to set the periodic rate
-5. Send START_PERIODIC_MEAS frame to start periodic measurement
-6. Set the system to Run mode.
+3. Send ENABLE_PERIODIC_CH frame to enable the required set of channels.
+4. Send PERIODIC_SAMPLE_RATE frame to set the periodic rate.
+5. Send START_PERIODIC_MEAS frame to start periodic measurement.
+6. Set the system to Run mode using DIP switches.
+
 After returning to run mode, the system will carry out the required measurements consecutively
 on the enabled channels. The time delay between each measurement is the periodic rate set.
 
