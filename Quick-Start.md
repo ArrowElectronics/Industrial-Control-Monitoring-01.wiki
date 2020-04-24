@@ -1,12 +1,12 @@
-# Demo Experiences
+# Demo User Configurations
 
-There are two Demo Experiences: Default Experience, User Defined Experience. For either experience you must provide the appropriate power to J5 and set the jumper as shown on the main page to set J5 as the power source.
+The kit offers two demo user configurations: a Default Configuration and a User Defined Configuration. For either configuration you must provide the appropriate power to J5 and set the jumper as shown on the main page to set J5 as the power source.
 
-## Default Experience
-The Default Experience offers a specific type of measurement and requires no further user configuration. The measurement requires a K-type thermocouple connected across channels 1 and 2 (by connecting to the appropriate pins on J2). The Default Experience also enables cold-junction compensation using an on-board RTD which is by default connected to channels 17, 18, 19, and 20. The temperature is measured periodically every 2 seconds.
+## Default Configuration
+The Default Configuration offers a specific type of measurement and requires no further user configuration. The measurement requires a K-type thermocouple connected across channels 1 and 2 (by connecting to the appropriate pins on J2). The Default Configuration also enables cold-junction compensation using an on-board RTD which is by default connected to channels 17, 18, 19, and 20. The temperature is measured periodically every 2 seconds.
 
-## User Defined Experience
-The User Defined Experience allows the user to configure the sensor IC as desired using the channels for virtually any functionality supported by the sensor IC. See [Channel 17-20 Connectivity](#Channel-17-20-Connectivity) below for more details on making these channels generically available in the User Defined Experience. In User Defined Experience you must first configure the board by sending a series of frames via the serial connection. The steps are as follows:
+## User Defined Configuration
+The User Defined Configuration allows the user to configure the sensor IC as desired using the channels for virtually any functionality supported by the sensor IC. See [Channel 17-20 Connectivity](#Channel-17-20-Connectivity) below for more details on making these channels generically available in the User Defined Configuration. In the User Defined Configuration you must first configure the board by sending a series of frames via the serial connection. The steps are as follows:
 
 1. Set the system to Configuration mode using the DIP switches as shown on the main page.  
 2. Send the necessary configuration frames over the RS485 channel (see [frame definitions](#Frame-definitions))  
@@ -18,10 +18,10 @@ Once returning to Run mode, the system will carry out the required measurement a
 The operation mode is set by DIP switches as shown in the image on the main page. There are three modes: Configuration Mode, Auto Mode, and Run Mode.
 
 ## Configuration Mode
-Configuration Mode is only used in the User Defined Experience. In this mode, the user sends frames to the board via a serial connection. During this mode the user may configure board parameters such as channel configuration, sample rate, and measurement method. These configuration parameters persist either until the board loses power, until the parameters are rewritten by sending further serial frames, or until the Auto Mode is entered.
+Configuration Mode is only used in the User Defined Configuration. In this mode, the user sends frames to the board via a serial connection. During this mode the user may configure board parameters such as channel configuration, sample rate, and measurement method. These configuration parameters persist either until the board loses power, until the parameters are rewritten by sending further serial frames, or until the Auto Mode is entered.
 
 ## Auto Mode
-Auto Mode is only used in the Default Experience. The user merely toggles into the Auto Mode and then immediately the board becomes automatically configured for the Default Experience. At this point the user can toggle to Run Mode and start measurement.
+Auto Mode is only used in the Default Configuration. The user merely toggles into the Auto Mode and then immediately the board becomes automatically configured for the Default Configuration. At this point the user can toggle to Run Mode and start measurement.
 
 ## Run Mode
 In Run Mode, the board takes one or more measurements and sends the results across the serial connection. The operation in Run Mode depends on how the board was previously configured either in Configuration Mode or Auto Mode. Note that in Run Mode the board outputs measurement data over the serial connection. The user should not send any frames to the board as any incoming serial frames will be ignored in Run Mode.
@@ -130,7 +130,7 @@ Temperature results. The system transmits the measured temperature in degrees C,
 
 ![](https://github.com/ArrowElectronics/Industrial-Control-Monitoring-01/blob/master/Images/Meas_Results.PNG)     
 
-When in the User Defined Experience, CH identifies the channel corresponding to the measurement result. When in the Default Experience, CH always equals 2.
+When in the the User Defined Configuration, CH identifies the channel corresponding to the measurement result. When in the Default Configuration, CH always equals 2.
 
 T4-T1 hold the measured temperature value. The bytes follow big-endian order, the first bit of T4 is bit 31, the last bit of T1 is bit 0. The value is in Q22.10, two’s complement format, where the upper 22 bits are the integer part, and the lower 10 bits are the fractional part.  
 
@@ -171,4 +171,4 @@ After returning to run mode, the system will carry out the required measurements
 on the enabled channels. The time delay between each measurement is the periodic rate set.
 
 ## Channel 17-20 Connectivity
-All channels 1-20 are brought out to the header on the board. However Channels 17-20 are also connected to the on-board RTD. This is because the Default Experience uses an RTD for cold junction compensation. This RTD connection is enabled by default, disallowing connections to channels 17-20 from the header. To connect external signals to these channels via the header you must remove the components as shown in the image below. ANION INSERT IMAGE.
+All channels 1-20 are brought out to the header on the board. However Channels 17-20 are also connected to the on-board RTD. This is because the Default Configuration uses an RTD for cold junction compensation. This RTD connection is enabled by default, disallowing connections to channels 17-20 from the header. To connect external signals to these channels via the header you must remove the components as shown in the image below. ANION INSERT IMAGE.
