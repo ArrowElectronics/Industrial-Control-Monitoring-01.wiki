@@ -4,7 +4,7 @@ The Industrial-Control-Monitoring-01 (ICM-01) kit is an evaluation board based o
 measurement system. It enables both configuration, and reading measurement results over a standard RS485 channel.
 Configuration modes are accessed using on-board switches. Additional information on the state of the system is offered by colored LEDs on board.
 
-The kit offers a default configuration, in which the system periodically measures temperature using a K-type thermocouple, with a cold junction on board. There is also a user defined configuration in which various other sensor types where the rate of signal change is low can be measured. Examples include pressure, strain gauge, etc. making this kit a good reference design or starting point for industrial control systems. Please contact Arrow to discuss supported use cases.
+The kit offers a default configuration, in which the system periodically measures temperature using a K-type thermocouple with on board cold junction compensation. There is also a user defined configuration in which various other sensor types can be measured. Examples include applications with a low rate of signal change such as pressure, strain gauge, etc. making this kit a good reference design or starting point for industrial control systems. Please contact Arrow to discuss supported use cases.
 
 The ICM-01 kit (Figure below) comprises the following four components:
 * ICM-01 Board
