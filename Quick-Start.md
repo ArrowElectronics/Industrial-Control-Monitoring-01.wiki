@@ -3,7 +3,7 @@
 There are two Demo Experiences: Default Experience, User Defined Experience. For either experience you must provide the appropriate power to J5 and set the jumper as shown on the main page to set J5 as the power source.
 
 ## Default Experience
-The Default Experience offers a specific type of measurement and requires no further user configuration. The measurement requires a K-type thermocouple connected across channels 1 and 2 (by connecting to the appropriate pins on J2). The Default Experience also enables cold-junction compensation using an on-board RTC which is by default connected to channels 17, 18, 19, and 20. The temperature is measured periodically every 2 seconds.
+The Default Experience offers a specific type of measurement and requires no further user configuration. The measurement requires a K-type thermocouple connected across channels 1 and 2 (by connecting to the appropriate pins on J2). The Default Experience also enables cold-junction compensation using an on-board RTD which is by default connected to channels 17, 18, 19, and 20. The temperature is measured periodically every 2 seconds.
 
 ## User Defined Experience
 The User Defined Experience allows the user to configure the sensor IC as desired using the channels for virtually any functionality supported by the sensor IC. See [Channel 17-20 Connectivity](#Channel-17-20-Connectivity) below for more details on making these channels generically available in the User Defined Experience. In User Defined Experience you must first configure the board by sending a series of frames via the serial connection. The steps are as follows:
