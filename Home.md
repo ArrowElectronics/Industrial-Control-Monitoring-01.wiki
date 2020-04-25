@@ -17,7 +17,7 @@ The user must provide the following items to evaluate the ICM-01 kit:
 * PC Serial Terminal Software
 
 ### Product Image
-<p align="left"><img src="https://github.com/ArrowElectronics/Industrial-Control-Monitoring-01/blob/master/Images/Top_assembly_with_descriptions%20Parts%20Reference%20Designators.jpg" >
+<p align="left"><img src="https://github.com/ArrowElectronics/Industrial-Control-Monitoring-01/blob/master/Images/Top_assembly_with_descriptions-Parts.png" >
 </p>  
 
 <p align="left"><img src="https://github.com/ArrowElectronics/Industrial-Control-Monitoring-01/blob/master/Images/Top_assembly_with_descriptions.jpg" >
