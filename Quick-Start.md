@@ -171,4 +171,7 @@ After returning to run mode, the system will carry out the required measurements
 on the enabled channels. The time delay between each measurement is the periodic rate set.
 
 ## Channel 17-20 Connectivity
-All channels 1-20 are brought out to the header on the board. However Channels 17-20 are also connected to the on-board RTD. This is because the Default Configuration uses an RTD for cold junction compensation. This RTD connection is enabled by default, disallowing connections to channels 17-20 from the header. To connect external signals to these channels via the header you must remove the components as shown in the image below. ANION INSERT IMAGE.
+All channels 1-20 are brought out to the header on the board. However Channels 17-20 are also connected to the on-board RTD. This is because the Default Configuration uses an RTD for cold junction compensation. This RTD connection is enabled by default, disallowing connections to channels 17-20 from the header. To connect external signals to these channels via the header you must remove the components as shown in the image below. ANION INSERT IMAGE.  
+
+![](https://github.com/ArrowElectronics/Industrial-Control-Monitoring-01/blob/master/Images/Sunset_board-Removed-RTD.png)   
+ 
