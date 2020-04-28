@@ -1,6 +1,6 @@
-# ICM-01: Industrial-Control-Monitoring-01
+# ICM-01: Industrial Control & Monitoring  
 
-The Industrial-Control-Monitoring-01 (ICM-01) kit is an evaluation board based on the LTC2983 temperature
+The Industrial Control & Monitoring (ICM-01) kit is an evaluation board based on the LTC2983 temperature
 measurement system. It enables both configuration, and reading measurement results over a standard RS485 channel.
 Configuration modes are accessed using on-board switches. Additional information on the state of the system is offered by colored LEDs on board.
 
