@@ -1,4 +1,4 @@
-# Demo User Configurations
+# Demo Configurations  
 
 The kit offers two demo user configurations: a Default Configuration and a User Defined Configuration. For either configuration you must provide the appropriate power to J5 and set the jumper as shown on the main page to set J5 as the power source.
 
