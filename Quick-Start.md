@@ -1,6 +1,6 @@
 # Demo Configurations  
 
-The kit offers two demo user configurations: a Default Configuration and a User Defined Configuration. For either configuration you must provide the appropriate power to J5 and set the jumper as shown on the main page to set J5 as the power source.
+The kit offers two demo configurations: a Default Configuration and a User Defined Configuration. For either configuration you must provide the appropriate power to J5 and set the jumper as shown on the main page to set J5 as the power source.
 
 ## Default Configuration
 The Default Configuration offers a specific type of measurement and requires no further user configuration. The measurement requires a K-type thermocouple connected across channels 1 and 2 (by connecting to the appropriate pins on J2). The Default Configuration also enables cold-junction compensation using an on-board RTD which is by default connected to channels 17, 18, 19, and 20. The temperature is measured periodically every 2 seconds.
