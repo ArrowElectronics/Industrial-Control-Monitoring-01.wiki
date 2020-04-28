@@ -69,5 +69,5 @@ See [product brief](../blob/master/Product%20Brief/ICM-01_PB.pdf) for a summary 
 
 ## Reference documentation  
 * [BOM](../blob/master/BOM/AR_SDAB_V2p1_DEFAULT_BOM.xlsx)  
-* [Schematics](../blob/master/schematics/AR_SDAB_V2p1_DEFAULT_SCH_2020-03-23.PDF)
+* [Schematics](../blob/master/schematics/ICM_01_V2p1_DEFAULT_SCH_2020-04-01.PDF)
 * [PCB CAD Layout Files](../blob/master/pcb_assembly_altium_source/pcb_assembly_altium_source.zip)
